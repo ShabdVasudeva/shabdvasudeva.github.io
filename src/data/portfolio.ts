@@ -86,7 +86,7 @@ export const DATA = {
         { name: "Machine Learning", icon: "tensorflow" },
         { name: "Pandas, NumPy", icon: "pandas" },
         { name: "scikit-learn", icon: "scikitlearn" },
-        { name: "Prompt Engineering" },
+        { name: "Prompt Engineering", icon: "https://cdn.simpleicons.org/claude" },
       ],
     },
     {
